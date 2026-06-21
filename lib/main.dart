@@ -1,9 +1,3 @@
-/*
- * [기말고사 과제: 어플리케이션 제작 - 하루의 한 장, 기록 노트]
- * 주제: 실제 달력 기반, 갤러리 사진 업로드 기능을 포함한 포토 다이어리 앱
- * 출처: Gemini AI 작성, Flutter 공식 문서 (DateTime, image_picker 활용)
- */
-
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
